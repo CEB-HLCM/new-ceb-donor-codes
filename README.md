@@ -138,7 +138,6 @@ The application uses EmailJS for submitting requests to the CEB team. Configurat
 
 ```env
 VITE_EMAILJS_PUBLIC_KEY=your_public_key
-VITE_EMAILJS_PRIVATE_KEY=your_private_key
 VITE_EMAILJS_SERVICE_ID=your_service_id
 VITE_EMAILJS_TEMPLATE_ID=your_template_id
 ```
@@ -157,7 +156,7 @@ When deploying to Netlify, the EmailJS credentials are safely exposed in the cli
 **Important**: 
 - EmailJS public keys, service IDs, and template IDs are meant to be public
 - Set your environment variables in Netlify's dashboard under Site Settings > Environment Variables
-- The private key provides additional verification but is not sensitive authentication data
+- The browser SDK does not use a private key; only the public key is required
 
 ## 📋 Development Roadmap
 
